@@ -129,6 +129,13 @@ function generatePage(template, spec, altSpec) {
     const canonUrl = spec.canonical.replace('https://satriaforklift.com', 'https://www.satriaforklift.com');
     html = html.replace(/<link rel="canonical"\s+href=".*?"/, `<link rel="canonical" href="${canonUrl}"`);
 
+    // Update Open Graph (OG) tags
+    html = html.replace(/<meta property="og:url"\s+content=".*?"/, `<meta property="og:url" content="${canonUrl}"`);
+    html = html.replace(/<meta property="og:title"\s+content=".*?"/, `<meta property="og:title" content="${spec.title.replace(/"/g, '&quot;')}"`);
+    if (spec.description) {
+        html = html.replace(/<meta property="og:description"\s+content="[^"]*"/, `<meta property="og:description" content="${spec.description.replace(/"/g, '&quot;')}"`);
+    }
+
     // Update Hreflang links
     const idUrl = spec.canonical.startsWith('https://satriaforklift.com/en/') ? altSpec.canonical : spec.canonical;
     const enUrl = spec.canonical.startsWith('https://satriaforklift.com/en/') ? spec.canonical : altSpec.canonical;
