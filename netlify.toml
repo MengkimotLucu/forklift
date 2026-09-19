@@ -1,3 +1,64 @@
+# Consolidate obsolete section URLs so search engines see one canonical page.
+[[redirects]]
+  from = "/beranda"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/armada"
+  to = "/#unit"
+  status = 301
+
+[[redirects]]
+  from = "/galeri"
+  to = "/#galeri"
+  status = 301
+
+[[redirects]]
+  from = "/wilayah"
+  to = "/#wilayah"
+  status = 301
+
+[[redirects]]
+  from = "/layanan"
+  to = "/#layanan"
+  status = 301
+
+[[redirects]]
+  from = "/faq"
+  to = "/#faq"
+  status = 301
+
+[[redirects]]
+  from = "/en/home"
+  to = "/en/"
+  status = 301
+
+[[redirects]]
+  from = "/en/fleet"
+  to = "/en/#unit"
+  status = 301
+
+[[redirects]]
+  from = "/en/gallery"
+  to = "/en/#galeri"
+  status = 301
+
+[[redirects]]
+  from = "/en/areas"
+  to = "/en/#wilayah"
+  status = 301
+
+[[redirects]]
+  from = "/en/testimonials"
+  to = "/en/#layanan"
+  status = 301
+
+[[redirects]]
+  from = "/en/faq"
+  to = "/en/#faq"
+  status = 301
+
 # SPA Navigation rewrites for English section
 [[redirects]]
   from = "/en/home"

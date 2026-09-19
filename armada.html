@@ -2,55 +2,64 @@
 <html lang="id">
 
 <head>
+    <meta charset="UTF-8">
     <!-- Ahrefs Analytics -->
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="x7jMiSqHzN4dj3YnEFFcbA" async></script>
     <!-- End Ahrefs Analytics -->
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-P7RMN9SJ');</script>
+    <!-- Google Tag Manager: defer until the critical render path is complete. -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+        window.addEventListener('load', function () {
+            var loadGtm = function () {
+                if (document.querySelector('script[data-gtm]')) return;
+                var script = document.createElement('script');
+                script.async = true;
+                script.dataset.gtm = 'true';
+                script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-P7RMN9SJ';
+                document.head.appendChild(script);
+            };
+            if ('requestIdleCallback' in window) requestIdleCallback(loadGtm, { timeout: 2500 });
+            else setTimeout(loadGtm, 1500);
+        }, { once: true });
+    </script>
     <!-- End Google Tag Manager -->
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Armada Rental Forklift & Sewa Crane 20 Ton Bandung | Satria Mandiri</title>
 
     <!-- Performance Optimization -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="dns-prefetch" href="https://placehold.co">
+    <link rel="preload" as="image" href="assets/images/hero_industrial_bg.webp" type="image/webp"
+        fetchpriority="high">
+    <link rel="preload" as="font" href="assets/fonts-plus-jakarta-sans-latin.woff2" type="font/woff2"
+        crossorigin>
 
     <!-- Meta SEO -->
     <meta name="description" content="Pilihan kapasitas unit rental forklift diesel 3-15 Ton & Mobile Crane 20-45 Ton terlengkap di Bandung Raya. Unit sehat prima siap kerja berat.">
-    <meta name="keywords"
-        content="sewa crane bandung, rental crane bandung, jasa sewa crane bandung, sewa crane terdekat, sewa mobile crane bandung, sewa truck crane bandung, sewa tmc bandung, rental rough terrain crane bandung, sewa crane bandung 20 ton, sewa crane 25 ton bandung, sewa mobile crane 35 ton bandung, rental crane 45 ton bandung, harga sewa crane bandung, biaya sewa crane bandung, sewa crane harian bandung, sewa crane bandung per shift, sewa crane bulanan bandung, sewa crane cimahi, sewa crane padalarang, sewa crane gedebage, sewa crane rancaekek, sewa crane batujajar, rental forklift bandung, sewa forklift cimahi, rental forklift gedebage, sewa forklift 15 ton">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0056b3">
     <link rel="canonical" href="https://www.satriaforklift.com/armada">
     <link rel="alternate" hreflang="id" href="https://www.satriaforklift.com/armada" />
     <link rel="alternate" hreflang="en" href="https://www.satriaforklift.com/en/fleet" />
+    <link rel="alternate" hreflang="x-default" href="https://www.satriaforklift.com/" />
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon.svg">
 
     <!-- Open Graph / Social Media -->
     <meta property="og:title" content="Armada Rental Forklift & Sewa Crane 20 Ton Bandung | Satria Mandiri">
     <meta property="og:description" content="Pilihan kapasitas unit rental forklift diesel 3-15 Ton & Mobile Crane 20-45 Ton terlengkap di Bandung Raya. Unit sehat prima siap kerja berat.">
-    <meta property="og:image" content="https://www.satriaforklift.com/assets/images/hero_industrial.png">
+    <meta property="og:image" content="https://www.satriaforklift.com/assets/images/hero_industrial.webp">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.satriaforklift.com/armada">
     <meta property="og:locale" content="id_ID">
+    <meta property="og:image:width" content="1344">
+    <meta property="og:image:height" content="768">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Fonts & Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
         media="print" onload="this.media='all'">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@700;800;900&display=swap"
-        rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.min.css">
 
     <!-- Schema Markup -->
@@ -60,7 +69,7 @@
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Satria Mandiri Forklift Bandung dan Cimahi",
-        "image": "https://www.satriaforklift.com/assets/images/hero_industrial.png",
+        "image": "https://www.satriaforklift.com/assets/images/hero_industrial.webp",
         "url": "https://www.satriaforklift.com/",
         "telephone": "+6281282215544",
         "priceRange": "$$",
@@ -109,11 +118,7 @@
           "Kutawaringin",
           "Bandung Barat"
         ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "148"
-        }
+        "@id": "https://www.satriaforklift.com/#business"
       },
       {
         "@context": "https://schema.org",
@@ -193,7 +198,7 @@
         "provider": {
           "@type": "LocalBusiness",
           "name": "Satria Mandiri Forklift",
-          "image": "https://www.satriaforklift.com/assets/images/hero_industrial.png",
+          "image": "https://www.satriaforklift.com/assets/images/hero_industrial.webp",
           "telephone": "+6281282215544",
           "priceRange": "$$",
           "address": {
@@ -204,11 +209,7 @@
             "postalCode": "40235",
             "addressCountry": "ID"
           },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "148"
-          }
+          "@id": "https://www.satriaforklift.com/#business"
         },
         "areaServed": [
           {
@@ -276,7 +277,7 @@
             "name": "Kutawaringin"
           }
         ],
-        "description": "Jasa rental forklift diesel kapasitas 3 sampai 7 ton untuk wilayah Bandung Raya dan Cimahi. Operator bersertifikat SIO aktif, unit prima siap kerja berat."
+        "description": "Jasa rental forklift diesel kapasitas 3 sampai 15 ton dan mobile crane 20 sampai 45 ton untuk wilayah Bandung Raya dan Cimahi. Operator bersertifikat SIO aktif."
       }
     ]
     </script>
@@ -288,11 +289,14 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
+    <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
     <!-- Floating CTA -->
     <a rel="nofollow"
-        href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20mau%20tanya%20sewa%20unit%20untuk%20wilayah%20..."
-        class="sticky-wa" title="Chat via WhatsApp" aria-label="Hubungi kami melalui WhatsApp">
+        href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20mau%20cek%20unit%20forklift%20atau%20crane%20untuk%20wilayah%20..."
+        class="sticky-wa" title="Cek unit via WhatsApp" aria-label="Cek unit forklift atau crane melalui WhatsApp">
         <i class="fab fa-whatsapp"></i>
+        <span>Cek Unit</span>
     </a>
 
     <a href="#home" class="back-to-top" id="backToTop" title="Back to Top" aria-label="Kembali ke atas">
@@ -302,7 +306,12 @@
     <header>
         <div class="container">
             <a href="/beranda" class="logo">
-                SATRIA MANDIRI<span>FORKLIFT</span>
+                <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                    <rect width="32" height="32" rx="7" fill="currentColor" />
+                    <path d="M9 8h12v4H13v3h7v4h-7v5H9V8Z" fill="white" />
+                    <path d="M22 8v16M25 8v16" stroke="white" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <span class="brand-name">SATRIA MANDIRI</span><span class="brand-service">FORKLIFT</span>
             </a>
             <nav id="nav-menu" itemscope itemtype="http://schema.org/SiteNavigationElement">
                 <a itemprop="url" href="/beranda"><span itemprop="name">Beranda</span></a>
@@ -317,7 +326,7 @@
             </nav>
             <div class="header-actions">
                 <div class="lang-dropdown">
-                    <button class="lang-dropdown-btn" aria-label="Pilih Bahasa / Select Language">
+                    <button class="lang-dropdown-btn" aria-label="ID — Bahasa Indonesia" aria-expanded="false">
                         <i class="fas fa-globe"></i> ID <i class="fas fa-chevron-down dropdown-arrow"></i>
                     </button>
                     <div class="lang-dropdown-content">
@@ -337,20 +346,31 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <!-- Hero Section -->
-        <section class="hero reveal">
+        <section class="hero">
             <div class="container hero-grid">
                 <div class="hero-content">
-                    <span class="hero-subtitle">BUTUH FORKLIFT ATAU CRANE CEPAT? KAMI DATANG SEKARANG!</span>
+                    <span class="hero-subtitle">RESPON CEPAT BANDUNG RAYA</span>
                     <h1 class="hero-title">Armada Rental Forklift & Sewa Crane 20 Ton Bandung</h1>
-                    <p class="hero-desc">Jasa sewa forklift diesel 3-15 Ton & Mobile Crane profesional di Bandung,
-                        Cimahi & sekitarnya. Dapatkan penawaran rental forklift terdekat harga kompetitif dengan operator berpengalaman.</p>
-                    <a rel="nofollow"
-                        href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20mau%20tanya%20sewa%20unit%20untuk%20wilayah%20..."
-                        class="btn btn-primary" aria-label="Pesan Forklift Sekarang">Hubungi via WhatsApp</a>
-                    <p style="margin-top: 30px; font-size: 0.95rem; color: var(--accent); font-weight: 600;">📍 Asli
-                        Bandung Raya, paham rute & jalur aman truk besar!</p>
+                    <p class="hero-desc">Sewa forklift diesel dan mobile crane untuk bongkar muat, turun mesin,
+                        relokasi pabrik, gudang, dan proyek outdoor. Operator SIO tersedia, unit terawat, dan admin
+                        siap bantu cek armada hari ini.</p>
+                    <div class="hero-actions">
+                        <a rel="nofollow"
+                            href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20mau%20cek%20ketersediaan%20unit%20hari%20ini%20untuk%20wilayah%20..."
+                            class="btn btn-primary" aria-label="Cek ketersediaan unit via WhatsApp"><i
+                                class="fab fa-whatsapp"></i> Cek Unit Tersedia</a>
+                        <a href="#unit" class="btn btn-secondary">Lihat Armada</a>
+                    </div>
+                    <div class="hero-trust-list" aria-label="Keunggulan utama Satria Mandiri Forklift">
+                        <span><i class="fas fa-check-circle" aria-hidden="true"></i> Forklift 3-15 Ton</span>
+                        <span><i class="fas fa-check-circle" aria-hidden="true"></i> Crane 20-45 Ton</span>
+                        <span><i class="fas fa-check-circle" aria-hidden="true"></i> Operator SIO</span>
+                        <span><i class="fas fa-check-circle" aria-hidden="true"></i> Harian atau kontrak</span>
+                    </div>
+                    <p class="hero-badge-bottom"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Pool Bandung,
+                        paham rute industri Cimahi, Batujajar, Kopo, Gedebage, dan Rancaekek.</p>
                 </div>
                 <div class="hero-visual">
                     <img src="assets/images/forklift_vector_hero.svg"
@@ -358,7 +378,30 @@
                         height="450">
                 </div>
             </div>
-        </section> <!-- Tentang Kami Section -->
+        </section>
+
+        <section class="proof-strip" aria-label="Bukti layanan Satria Mandiri Forklift">
+            <div class="container proof-strip-grid">
+                <div class="proof-item">
+                    <span class="proof-value">2018</span>
+                    <span class="proof-label">Mulai Melayani Proyek Bandung Raya</span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-value">3-15T</span>
+                    <span class="proof-label">Pilihan Forklift Diesel Outdoor</span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-value">20-45T</span>
+                    <span class="proof-label">Mobile Crane untuk Angkat Berat</span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-value">SIO</span>
+                    <span class="proof-label">Operator Bersertifikat dan Terbiasa Lapangan</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tentang Kami Section -->
         <section id="about" class="about-section reveal">
             <div class="container">
                 <div class="about-grid">
@@ -385,8 +428,8 @@
                     <!-- Kolom Kanan: Media Visual & Floating Badge -->
                     <div class="about-media">
                         <div class="image-container">
-                            <img src="assets/images/hero_industrial.png" alt="Armada Satria Mandiri Forklift Bandung"
-                                class="about-img" loading="lazy" width="600" height="450">
+                            <img src="assets/images/hero_industrial.webp" alt="Armada Satria Mandiri Forklift Bandung"
+                                class="about-img" loading="lazy" decoding="async" width="600" height="343">
 
                             <!-- Floating Orange Badge -->
                             <div class="experience-badge">
@@ -405,8 +448,8 @@
             <div class="container">
                 <div class="section-title">
                     <h2>Keunggulan Satria Mandiri Forklift Karasak Lama</h2>
-                    <p>Layanan sewa forklift diesel profesional dan terpercaya untuk kota dan pinggiran Bandung Raya.
-                    </p>
+                    <p>Vendor rental forklift yang fokus pada pekerjaan lapangan: cepat dihubungi, jelas unitnya, dan
+                        siap bantu hitung kebutuhan sebelum unit dikirim.</p>
                 </div>
                 <div class="features-grid">
                     <div class="feature-card">
@@ -429,6 +472,16 @@
                         <h3>Harga Kompetitif</h3>
                         <p>Tarif transparan tanpa biaya tersembunyi. Tersedia paket sewa harian hingga bulanan.</p>
                     </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-route"></i></div>
+                        <h3>Paham Jalur Lokal</h3>
+                        <p>Tim lokal Bandung membantu estimasi akses unit ke pabrik, gudang, dan area proyek.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-clipboard-check"></i></div>
+                        <h3>Survey Kebutuhan</h3>
+                        <p>Konsultasi kapasitas, medan, dan jadwal kerja agar unit yang datang tidak salah pilih.</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -437,9 +490,12 @@
             <div class="container">
                 <div class="section-header-tabs">
                     <div class="section-title-alt">
-                        <span class="section-subtitle">— ARMADA KAMI</span>
-                        <h2>Pilih Unit Forklift</h2>
-                        <p style="margin-top: 10px; color: var(--text-muted); max-width: 600px;">Kami melayani berbagai <strong>pekerjaan konstruksi</strong> di Bandung Raya dengan pilihan <strong>armada rental forklift</strong> terlengkap dan prima. Kami juga menyediakan layanan <strong>sewa crane</strong> dengan kapasitas beragam. Harap dicatat bahwa <strong>harga belum termasuk</strong> biaya mobilisasi dan demobilisasi.</p>
+                        <span class="section-subtitle">ARMADA FORKLIFT</span>
+                        <h2>Pilih Unit Sesuai Beban dan Lokasi</h2>
+                        <p style="margin-top: 10px; color: var(--text-muted); max-width: 680px;">Gunakan panduan ini
+                            untuk memilih kapasitas awal. Jika belum yakin, kirim foto barang atau lokasi ke WhatsApp;
+                            tim kami bantu rekomendasikan unit agar pekerjaan bongkar muat, turun mesin, atau relokasi
+                            berjalan aman.</p>
                     </div>
                     <div class="unit-tabs">
                         <button class="tab-btn active" data-target="unit-3t">3</button>
@@ -455,9 +511,9 @@
                         <div class="unit-detailed-card">
                             <div class="unit-card-visual">
                                 <div class="unit-img-wrapper">
-                                    <img src="assets/images/unit_3t1.png"
+                                    <img src="assets/images/unit_3t1.webp"
                                         alt="Sewa Forklift 3 Ton Bandung - Satria Mandiri Forklift" class="unit-img"
-                                        loading="lazy" width="400" height="300">
+                                        loading="lazy" decoding="async" width="400" height="300">
                                     <span class="unit-badge-ton">3T</span>
                                 </div>
                             </div>
@@ -465,7 +521,7 @@
                                 <div class="unit-card-header">
                                     <h3 class="unit-card-title">3 Ton</h3>
                                     <p class="unit-card-subtitle">Forklift Diesel Compact</p>
-                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia • Siap
+                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia - Siap
                                         Kirim</span>
                                 </div>
                                 <div class="unit-card-specs">
@@ -488,7 +544,7 @@
                                 </div>
                                 <a rel="nofollow"
                                     href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20ingin%20tanya%20ketersediaan%20unit%203%20Ton%20untuk%20wilayah%20..."
-                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Harga & Ketersediaan</a>
+                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Unit 3 Ton</a>
 
                             </div>
                         </div>
@@ -499,9 +555,9 @@
                         <div class="unit-detailed-card">
                             <div class="unit-card-visual">
                                 <div class="unit-img-wrapper">
-                                    <img src="assets/images/forklift_5t.png"
+                                    <img src="assets/images/forklift_5t.webp"
                                         alt="Sewa Forklift 5 Ton Bandung - Satria Mandiri Forklift" class="unit-img"
-                                        loading="lazy" width="400" height="300">
+                                        loading="lazy" decoding="async" width="400" height="300">
                                     <span class="unit-badge-ton">5T</span>
                                 </div>
                             </div>
@@ -509,7 +565,7 @@
                                 <div class="unit-card-header">
                                     <h3 class="unit-card-title">5 Ton</h3>
                                     <p class="unit-card-subtitle">Forklift Diesel Medium Duty</p>
-                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia • Siap
+                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia - Siap
                                         Kirim</span>
                                 </div>
                                 <div class="unit-card-specs">
@@ -532,7 +588,7 @@
                                 </div>
                                 <a rel="nofollow"
                                     href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20ingin%20tanya%20ketersediaan%20unit%205%20Ton%20untuk%20wilayah%20..."
-                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Harga & Ketersediaan</a>
+                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Unit 5 Ton</a>
 
                             </div>
                         </div>
@@ -543,9 +599,9 @@
                         <div class="unit-detailed-card">
                             <div class="unit-card-visual">
                                 <div class="unit-img-wrapper">
-                                    <img src="assets/images/forklift_7t.png"
+                                    <img src="assets/images/forklift_7t.webp"
                                         alt="Sewa Forklift 7 Ton Bandung - Satria Mandiri Forklift" class="unit-img"
-                                        loading="lazy" width="400" height="300">
+                                        loading="lazy" decoding="async" width="400" height="300">
                                     <span class="unit-badge-ton">7T</span>
                                 </div>
                             </div>
@@ -553,7 +609,7 @@
                                 <div class="unit-card-header">
                                     <h3 class="unit-card-title">7 Ton</h3>
                                     <p class="unit-card-subtitle">Forklift Diesel Heavy Duty</p>
-                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia • Siap
+                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia - Siap
                                         Kirim</span>
                                 </div>
                                 <div class="unit-card-specs">
@@ -576,7 +632,7 @@
                                 </div>
                                 <a rel="nofollow"
                                     href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20ingin%20tanya%20ketersediaan%20unit%207%20Ton%20untuk%20wilayah%20..."
-                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Harga & Ketersediaan</a>
+                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Unit 7 Ton</a>
 
                             </div>
                         </div>
@@ -587,9 +643,9 @@
                         <div class="unit-detailed-card">
                             <div class="unit-card-visual">
                                 <div class="unit-img-wrapper">
-                                    <img src="assets/images/forklift_15t.png"
+                                    <img src="assets/images/forklift_15t.webp"
                                         alt="Sewa Forklift 15 Ton Bandung - Satria Mandiri Forklift" class="unit-img"
-                                        loading="lazy" width="400" height="300">
+                                        loading="lazy" decoding="async" width="400" height="300">
                                     <span class="unit-badge-ton">15T</span>
                                 </div>
                             </div>
@@ -597,8 +653,7 @@
                                 <div class="unit-card-header">
                                     <h3 class="unit-card-title">15 Ton</h3>
                                     <p class="unit-card-subtitle">Forklift Diesel Super Heavy Duty</p>
-                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia •
-                                        Hubungi Pool</span>
+                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia - Hubungi Pool</span>
                                 </div>
                                 <div class="unit-card-specs">
                                     <div class="spec-card">
@@ -620,7 +675,7 @@
                                 </div>
                                 <a rel="nofollow"
                                     href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20ingin%20tanya%20ketersediaan%20unit%2015%20Ton%20untuk%20wilayah%20..."
-                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Harga & Ketersediaan</a>
+                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Unit 15 Ton</a>
 
                             </div>
                         </div>
@@ -628,7 +683,7 @@
                 </div>
 
                 <div class="other-units-cta">
-                    <p>Butuh kapasitas lain or armada khusus? <a
+                    <p>Butuh kapasitas lain atau belum yakin pilih unit? <a
                             href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20mau%20tanya%20sewa%20unit%20kapasitas%20lain..."
                             target="_blank" rel="noopener noreferrer">Hubungi Kami via WhatsApp</a></p>
                 </div>
@@ -640,8 +695,11 @@
             <div class="container">
                 <div class="section-header-tabs">
                     <div class="section-title-alt">
-                        <span class="section-subtitle">— ARMADA CRANE KAMI</span>
-                        <h2>Pilih Unit Crane</h2>
+                        <span class="section-subtitle">ARMADA CRANE</span>
+                        <h2>Mobile Crane untuk Kebutuhan Angkat Berat</h2>
+                        <p style="margin-top: 10px; color: var(--text-muted); max-width: 680px;">Untuk erection baja,
+                            instalasi mesin, konstruksi, dan pekerjaan yang membutuhkan jangkauan boom. Tim kami bantu
+                            cek kapasitas berdasarkan berat beban, radius kerja, dan akses lokasi.</p>
                     </div>
                     <div class="unit-tabs">
                         <button class="tab-btn active" data-target="crane-20t">20</button>
@@ -657,9 +715,9 @@
                         <div class="unit-detailed-card">
                             <div class="unit-card-visual">
                                 <div class="unit-img-wrapper">
-                                    <img src="assets/images/crane_20t.png"
+                                    <img src="assets/images/crane_20t.webp"
                                         alt="Sewa Mobile Crane 20 Ton Bandung - Satria Mandiri Forklift"
-                                        class="unit-img" loading="lazy" width="400" height="300">
+                                        class="unit-img" loading="lazy" decoding="async" width="400" height="300">
                                     <span class="unit-badge-ton">20T</span>
                                 </div>
                             </div>
@@ -667,7 +725,7 @@
                                 <div class="unit-card-header">
                                     <h3 class="unit-card-title">20 Ton</h3>
                                     <p class="unit-card-subtitle">Mobile / Truck Crane</p>
-                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia • Siap
+                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia - Siap
                                         Kirim</span>
                                 </div>
                                 <div class="unit-card-specs">
@@ -690,7 +748,7 @@
                                 </div>
                                 <a rel="nofollow"
                                     href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20ingin%20tanya%20ketersediaan%20unit%20Crane%2020%20Ton%20untuk%20wilayah%20..."
-                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Harga & Ketersediaan</a>
+                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Crane 20 Ton</a>
 
                             </div>
                         </div>
@@ -701,9 +759,9 @@
                         <div class="unit-detailed-card">
                             <div class="unit-card-visual">
                                 <div class="unit-img-wrapper">
-                                    <img src="assets/images/crane_25t.png"
+                                    <img src="assets/images/crane_25t.webp"
                                         alt="Sewa Mobile Crane 25 Ton Bandung - Satria Mandiri Forklift"
-                                        class="unit-img" loading="lazy" width="400" height="300">
+                                        class="unit-img" loading="lazy" decoding="async" width="400" height="300">
                                     <span class="unit-badge-ton">25T</span>
                                 </div>
                             </div>
@@ -711,7 +769,7 @@
                                 <div class="unit-card-header">
                                     <h3 class="unit-card-title">25 Ton</h3>
                                     <p class="unit-card-subtitle">Mobile / Truck Crane</p>
-                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia • Siap
+                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia - Siap
                                         Kirim</span>
                                 </div>
                                 <div class="unit-card-specs">
@@ -735,7 +793,7 @@
                                 </div>
                                 <a rel="nofollow"
                                     href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20ingin%20tanya%20ketersediaan%20unit%20Crane%2025%20Ton%20untuk%20wilayah%20..."
-                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Harga & Ketersediaan</a>
+                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Crane 25 Ton</a>
 
                             </div>
                         </div>
@@ -746,9 +804,9 @@
                         <div class="unit-detailed-card">
                             <div class="unit-card-visual">
                                 <div class="unit-img-wrapper">
-                                    <img src="assets/images/crane_35t.png"
+                                    <img src="assets/images/crane_35t.webp"
                                         alt="Sewa Rough Terrain Crane 35 Ton Bandung - Satria Mandiri Forklift"
-                                        class="unit-img" loading="lazy" width="400" height="300">
+                                        class="unit-img" loading="lazy" decoding="async" width="400" height="300">
                                     <span class="unit-badge-ton">35T</span>
                                 </div>
                             </div>
@@ -756,7 +814,7 @@
                                 <div class="unit-card-header">
                                     <h3 class="unit-card-title">35 Ton</h3>
                                     <p class="unit-card-subtitle">Rough Terrain Crane (Off-Road)</p>
-                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia • Siap
+                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia - Siap
                                         Kirim</span>
                                 </div>
                                 <div class="unit-card-specs">
@@ -781,7 +839,7 @@
                                 </div>
                                 <a rel="nofollow"
                                     href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20ingin%20tanya%20ketersediaan%20unit%20Crane%2035%20Ton%20untuk%20wilayah%20..."
-                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Harga & Ketersediaan</a>
+                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Crane 35 Ton</a>
 
                             </div>
                         </div>
@@ -792,9 +850,9 @@
                         <div class="unit-detailed-card">
                             <div class="unit-card-visual">
                                 <div class="unit-img-wrapper">
-                                    <img src="assets/images/crane_45t.png"
+                                    <img src="assets/images/crane_45t.webp"
                                         alt="Sewa Mobile Crane 45 Ton Bandung - Satria Mandiri Forklift"
-                                        class="unit-img" loading="lazy" width="400" height="300">
+                                        class="unit-img" loading="lazy" decoding="async" width="400" height="300">
                                     <span class="unit-badge-ton">45T</span>
                                 </div>
                             </div>
@@ -802,7 +860,7 @@
                                 <div class="unit-card-header">
                                     <h3 class="unit-card-title">45 Ton</h3>
                                     <p class="unit-card-subtitle">Mobile / Truck Crane Heavy Duty</p>
-                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia • Siap
+                                    <span class="availability-badge"><i class="fas fa-circle"></i> Unit Tersedia - Siap
                                         Kirim</span>
                                 </div>
                                 <div class="unit-card-specs">
@@ -826,7 +884,7 @@
                                 </div>
                                 <a rel="nofollow"
                                     href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20ingin%20tanya%20ketersediaan%20unit%20Crane%2045%20Ton%20untuk%20wilayah%20..."
-                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Harga & Ketersediaan</a>
+                                    class="btn-card-cta"><i class="fab fa-whatsapp"></i> Cek Crane 45 Ton</a>
 
                             </div>
                         </div>
@@ -845,56 +903,57 @@
         <section id="galeri" class="reveal">
             <div class="container">
                 <div class="section-title">
-                    <h2>Galeri Unit di Lapangan</h2>
-                    <p>Dokumentasi asli aktivitas <strong>sewa forklift</strong> dan <strong>rental forklift</strong> dari Satria Mandiri untuk penanganan <strong>alat berat</strong>. Kami juga menyediakan layanan <strong>rental forklift 15 ton bandung</strong> dalam kondisi prima siap dikirim ke lokasi proyek Anda.</p>
+                    <h2>Bukti Unit Bekerja di Lapangan</h2>
+                    <p>Dokumentasi aktivitas <strong>sewa forklift</strong> dan <strong>rental forklift</strong> Satria
+                        Mandiri untuk gudang, pabrik, konstruksi, dan pemindahan mesin di Bandung Raya.</p>
                 </div>
 
                 <div class="gallery-grid">
                     <div class="gallery-item large">
-                        <img src="assets/images/gallery_1.png"
+                        <img src="assets/images/gallery_1.webp" width="1280" height="963"
                             alt="Aktivitas bongkar muat mesin pabrik menggunakan Forklift Diesel 7 Ton Satria Mandiri Forklift di Kawasan Industri Cimareme"
-                            loading="lazy">
-                        <div class="gallery-caption">PROYEK CIMAREME</div>
+                            loading="lazy" decoding="async">
+                        <div class="gallery-caption">CIMAREME - BONGKAR MESIN</div>
                     </div>
                     <div class="gallery-item">
-                        <img src="assets/images/gallery_2.png"
+                        <img src="assets/images/gallery_2.webp" width="1024" height="1024"
                             alt="Proses penurunan barang logistik menggunakan Forklift Diesel 5 Ton Satria Mandiri Forklift di pergudangan Gedebage Bandung"
-                            loading="lazy">
-                        <div class="gallery-caption">LOGISTIK GEDEBAGE</div>
+                            loading="lazy" decoding="async">
+                        <div class="gallery-caption">GEDEBAGE - LOGISTIK GUDANG</div>
                     </div>
                     <div class="gallery-item tall">
-                        <img src="assets/images/gallery_3.png"
+                        <img src="assets/images/gallery_3.webp" width="720" height="1280"
                             alt="Forklift Diesel 3 Ton Satria Mandiri Forklift melakukan bongkar muat kontainer di kawasan Bizpark Kopo Bandung"
-                            loading="lazy">
-                        <div class="gallery-caption">WAREHOUSE KOPO</div>
+                            loading="lazy" decoding="async">
+                        <div class="gallery-caption">KOPO - WAREHOUSE</div>
                     </div>
                     <div class="gallery-item wide">
-                        <img src="assets/images/gallery_4.png"
+                        <img src="assets/images/gallery_4.webp" width="1024" height="1024"
                             alt="Rental Forklift Heavy Duty 7 Ton untuk proyek konstruksi baja di Batujajar Bandung Barat"
-                            loading="lazy">
-                        <div class="gallery-caption">BATUJAJAR PROJECT</div>
+                            loading="lazy" decoding="async">
+                        <div class="gallery-caption">BATUJAJAR - PROYEK BAJA</div>
                     </div>
                     <div class="gallery-item">
-                        <img src="assets/images/gallery_5.png"
+                        <img src="assets/images/gallery_5.webp" width="1024" height="1024"
                             alt="Jasa sewa forklift 5 ton memindahkan material industri berat di kawasan Padalarang"
-                            loading="lazy">
-                        <div class="gallery-caption">PADALARANG AREA</div>
+                            loading="lazy" decoding="async">
+                        <div class="gallery-caption">PADALARANG - MATERIAL BERAT</div>
                     </div>
                     <div class="gallery-item">
-                        <img src="assets/images/gallery_6.png"
+                        <img src="assets/images/gallery_6.webp" width="720" height="1280"
                             alt="Sewa forklift compact 3 ton Satria Mandiri Forklift untuk operasional gudang sempit di Kota Cimahi"
-                            loading="lazy">
-                        <div class="gallery-caption">GUDANG CIMAHI</div>
+                            loading="lazy" decoding="async">
+                        <div class="gallery-caption">CIMAHI - AREA GUDANG</div>
                     </div>
                     <div class="gallery-item cta-tile">
                         <div class="gallery-cta-content">
                             <i class="fas fa-headset cta-tile-icon"></i>
                             <h3>SATRIA MANDIRI FORKLIFT</h3>
-                            <p>Layanan Sewa Cepat 24 Jam</p>
+                            <p>Kirim lokasi dan estimasi berat barang, kami bantu cek unit yang cocok.</p>
                             <a rel="nofollow"
                                 href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift,%20saya%20mau%20tanya%20sewa%20unit%20untuk%20wilayah%20..."
                                 class="btn-tile-wa" title="Hubungi WhatsApp Satria Mandiri Forklift"
-                                aria-label="Hubungi WhatsApp Satria Mandiri Forklift"><i class="fab fa-whatsapp"></i>
+                                aria-label="Hubungi WA via WhatsApp"><i class="fab fa-whatsapp"></i>
                                 Hubungi
                                 WA</a>
                         </div>
@@ -923,7 +982,7 @@
                                     Industri Cimareme</strong>. Unit sehat dan operator sangat ahli."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Heri</h4><span>Kawasan Industri Cimareme</span>
+                                    <p class="author-name">Pak Heri</p><span>Kawasan Industri Cimareme</span>
                                 </div>
                             </div>
                         </div>
@@ -935,7 +994,7 @@
                                 sangat lancar. Respon admin Satria Mandiri Forklift luar biasa."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Andi</h4><span>Batujajar, KBB</span>
+                                    <p class="author-name">Pak Andi</p><span>Batujajar, KBB</span>
                                 </div>
                             </div>
                         </div>
@@ -947,7 +1006,7 @@
                                 selalu standby tepat waktu untuk bongkar muat."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Ibu Maya</h4><span>Kopo, Bandung</span>
+                                    <p class="author-name">Ibu Maya</p><span>Kopo, Bandung</span>
                                 </div>
                             </div>
                         </div>
@@ -960,7 +1019,7 @@
                             </p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Deni</h4><span>Soekarno-Hatta, Bandung</span>
+                                    <p class="author-name">Pak Deni</p><span>Soekarno-Hatta, Bandung</span>
                                 </div>
                             </div>
                         </div>
@@ -972,7 +1031,7 @@
                                 lancar jaya. Operatornya sangat hati-hati dan profesional."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Agus</h4><span>Padalarang, KBB</span>
+                                    <p class="author-name">Pak Agus</p><span>Padalarang, KBB</span>
                                 </div>
                             </div>
                         </div>
@@ -984,7 +1043,7 @@
                                     Industrial</strong>. Armada forklift dieselnya sangat terawat dan kuat."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Haji Jajang</h4><span>Kutawaringin, Kab. Bandung</span>
+                                    <p class="author-name">Haji Jajang</p><span>Kutawaringin, Kab. Bandung</span>
                                 </div>
                             </div>
                         </div>
@@ -996,7 +1055,7 @@
                                 Unit datang kurang dari 1 jam sejak dipesan."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Rahmat</h4><span>Cimahi Tengah</span>
+                                    <p class="author-name">Pak Rahmat</p><span>Cimahi Tengah</span>
                                 </div>
                             </div>
                         </div>
@@ -1008,7 +1067,7 @@
                                 diesel Satria Mandiri tetap tangguh dan andal di segala medan."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Yayan</h4><span>Dayeuhkolot, Bandung</span>
+                                    <p class="author-name">Pak Yayan</p><span>Dayeuhkolot, Bandung</span>
                                 </div>
                             </div>
                         </div>
@@ -1020,7 +1079,7 @@
                                 waktu. Sangat membantu jadwal produksi pabrik kami."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Iwan</h4><span>Rancaekek, Bandung</span>
+                                    <p class="author-name">Pak Iwan</p><span>Rancaekek, Bandung</span>
                                 </div>
                             </div>
                         </div>
@@ -1033,7 +1092,7 @@
                             </p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Ibu Sari</h4><span>Gedebage, Bandung</span>
+                                    <p class="author-name">Ibu Sari</p><span>Gedebage, Bandung</span>
                                 </div>
                             </div>
                         </div>
@@ -1045,7 +1104,7 @@
                                 sukses besar. Operatornya sangat sabar dan teliti."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Dadang</h4><span>Margaasih, Bandung</span>
+                                    <p class="author-name">Pak Dadang</p><span>Margaasih, Bandung</span>
                                 </div>
                             </div>
                         </div>
@@ -1058,7 +1117,7 @@
                             </p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Pak Toto</h4><span>Cileunyi, Bandung</span>
+                                    <p class="author-name">Pak Toto</p><span>Cileunyi, Bandung</span>
                                 </div>
                             </div>
                         </div>
@@ -1070,7 +1129,7 @@
                                 Forklift dieselnya selalu dalam kondisi prima dan siap kerja."</p>
                             <div class="author-info">
                                 <div class="author-meta">
-                                    <h4>Koordinator Gudang</h4><span>Bandung Kulon</span>
+                                    <p class="author-name">Koordinator Gudang</p><span>Bandung Kulon</span>
                                 </div>
                             </div>
                         </div>
@@ -1142,7 +1201,7 @@
             <div class="container">
                 <div class="section-title">
                     <h2>Pertanyaan Umum (FAQ)</h2>
-                    <p>Beberapa hal yang sering ditanyakan pelanggan kami.</p>
+                    <p>Jawaban cepat sebelum Anda chat admin untuk sewa forklift atau crane.</p>
                 </div>
                 <div class="faq-container-grid">
                     <div class="faq-column">
@@ -1187,6 +1246,17 @@
                             <div class="faq-answer">
                                 <p>Satu shift kerja adalah 8 jam (termasuk 1 jam istirahat). Kami juga melayani
                                     pengerjaan lembur atau shift malam sesuai kebutuhan operasional Anda.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Berapa harga sewa forklift di Bandung?</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Harga tergantung kapasitas unit, durasi sewa, lokasi, dan kebutuhan operator. Kirim
+                                    lokasi kerja, estimasi berat barang, dan jadwal ke WhatsApp agar kami bisa berikan
+                                    penawaran yang lebih akurat.</p>
                             </div>
                         </div>
                     </div>
@@ -1234,6 +1304,17 @@
                                 </p>
                             </div>
                         </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Apakah bisa survey lokasi sebelum unit dikirim?</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Bisa. Untuk pekerjaan berat, akses sempit, atau pengangkatan dengan crane, kami
+                                    sarankan konsultasi dan survey terlebih dahulu agar kapasitas unit, radius kerja,
+                                    dan jalur masuk aman.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1246,7 +1327,12 @@
             <div class="footer-grid">
                 <div class="footer-section">
                     <a href="/beranda" class="footer-logo">
-                        SATRIA MANDIRI<span>FORKLIFT</span>
+                        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <rect width="32" height="32" rx="7" fill="currentColor" />
+                            <path d="M9 8h12v4H13v3h7v4h-7v5H9V8Z" fill="white" />
+                            <path d="M22 8v16M25 8v16" stroke="white" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                        <span class="brand-name">SATRIA MANDIRI</span><span class="brand-service">FORKLIFT</span>
                     </a>
                     <p class="footer-text">Layanan rental forklift diesel profesional di Bandung Raya. Berpengalaman
                         melayani ratusan proyek dengan unit prima terawat dan operator ber-SIO aktif.</p>
