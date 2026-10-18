@@ -137,6 +137,11 @@
   to = "/sewa-forklift-7-ton-bandung.html"
   status = 200
 
+[[redirects]]
+  from = "/sewa-forklift-10-ton-bandung"
+  to = "/sewa-forklift-10-ton-bandung.html"
+  status = 200
+
 # Clean URLs for localized subpages (Indonesian)
 [[redirects]]
   from = "/rental-forklift-cimareme-batujajar"
@@ -169,6 +174,11 @@
   to = "/en/rent-forklift-7-ton-bandung.html"
   status = 200
 
+[[redirects]]
+  from = "/en/rent-forklift-10-ton-bandung"
+  to = "/en/rent-forklift-10-ton-bandung.html"
+  status = 200
+
 # Clean URLs for localized subpages (English)
 [[redirects]]
   from = "/en/rental-forklift-cimareme-batujajar"
@@ -186,6 +196,31 @@
   status = 200
 
 # Clean URLs for Crane subpages (Indonesian)
+[[redirects]]
+  from = "/rental-crane-bandung"
+  to = "/rental-crane-bandung.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/"
+  to = "/blog/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/harga-sewa-forklift-bandung"
+  to = "/blog/harga-sewa-forklift-bandung.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/cara-memilih-kapasitas-forklift"
+  to = "/blog/cara-memilih-kapasitas-forklift.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/sewa-crane-bandung-survey-lokasi"
+  to = "/blog/sewa-crane-bandung-survey-lokasi.html"
+  status = 200
+
 [[redirects]]
   from = "/sewa-crane-20-ton-bandung"
   to = "/sewa-crane-20-ton-bandung.html"

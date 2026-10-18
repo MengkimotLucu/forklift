@@ -58,6 +58,20 @@ const subpagesId = [
         `
     },
     {
+        filename: 'sewa-forklift-10-ton-bandung.html',
+        canonical: 'https://satriaforklift.com/sewa-forklift-10-ton-bandung',
+        title: 'Sewa Forklift 10 Ton Bandung | Heavy Duty & Operator SIO',
+        description: 'Sewa forklift 10 ton Bandung untuk pemindahan mesin dan beban industri. Unit diesel heavy duty, operator SIO, survey lokasi, dan pengiriman Bandung Raya.',
+        h1: 'Sewa Forklift Diesel 10 Ton di Bandung',
+        subtitle: 'HEAVY DUTY UNTUK MESIN INDUSTRI DAN BEBAN BESAR',
+        desc: 'Butuh rental forklift 10 ton di Bandung? Kami membantu pemindahan mesin, material konstruksi, dan bongkar muat industri dengan operator SIO serta survey akses lokasi.',
+        activeTab: '10t',
+        deskripsiKhusus: `
+            <p><strong>Sewa forklift 10 ton Bandung</strong> cocok untuk pemindahan mesin pabrik, material konstruksi, peti kemas, dan beban industri yang membutuhkan kapasitas lebih besar dari unit 7 ton. Sebelum pengiriman, tim kami membantu memeriksa berat beban, titik angkat, lebar akses, dan kondisi lantai.</p>
+            <p>Layanan tersedia untuk Bandung Kota, Cimahi, Batujajar, Cimareme, Gedebage, Kopo, Rancaekek, dan kawasan industri Bandung Raya. Kirim lokasi, perkiraan berat, serta jadwal kerja melalui WhatsApp untuk mendapatkan rekomendasi unit dan penawaran mobilisasi.</p>
+        `
+    },
+    {
         filename: 'sewa-forklift-15-ton-bandung.html',
         canonical: 'https://satriaforklift.com/sewa-forklift-15-ton-bandung',
         title: 'Sewa Forklift 15 Ton Bandung & Cimahi | Satria Mandiri Forklift & Crane',
@@ -241,6 +255,17 @@ const subpagesEn = [
             <p>For heavy-duty industrial needs, our 7 Ton forklift delivers extra lifting power to handle structural steel, concrete pipes, and large factory machinery. The thick reinforced chassis guarantees safe operation under heavy loads in demanding site conditions.</p>
             <p>All our 7 Ton rental units are operated by highly experienced crew holding active Kemenaker SIO licenses. We offer flexible rental options, including daily, shift-based, or long-term monthly contracts to fit your project budget in Bandung Raya.</p>
         `
+    },
+    {
+        filename: 'en/rent-forklift-10-ton-bandung.html',
+        canonical: 'https://satriaforklift.com/en/rent-forklift-10-ton-bandung',
+        title: 'Rent 10 Ton Forklift Bandung | Heavy-Duty SIO Operator',
+        description: 'Rent a 10-ton diesel forklift in Bandung for machinery moving and industrial loads. SIO operators, site survey, and Bandung Raya delivery.',
+        h1: '10 Ton Diesel Forklift Rental in Bandung',
+        subtitle: 'HEAVY-DUTY FOR INDUSTRIAL MACHINERY AND LARGE LOADS',
+        desc: 'Need a 10-ton forklift rental in Bandung? We support machinery relocation, construction materials, and industrial loading with SIO operators and site access checks.',
+        activeTab: '10t',
+        deskripsiKhusus: `<p>Our <strong>10-ton forklift rental in Bandung</strong> is designed for factory machinery, construction materials, containers, and industrial loads. Our team can review load weight, lifting points, access width, and floor conditions before dispatch.</p><p>Service covers Bandung City, Cimahi, Batujajar, Cimareme, Gedebage, Kopo, Rancaekek, and Bandung Raya industrial areas.</p>`
     },
     {
         filename: 'en/rent-forklift-15-ton-bandung.html',
@@ -428,6 +453,11 @@ function generateHTML(template, spec, altSpec, isEn) {
         html = html.replace(/class="tab-btn"\s+data-target="unit-7t"/, 'class="tab-btn active" data-target="unit-7t"');
         html = html.replace(/class="unit-tab-content active"\s+id="unit-3t"/, 'class="unit-tab-content" id="unit-3t"');
         html = html.replace(/class="unit-tab-content"\s+id="unit-7t"/, 'class="unit-tab-content active" id="unit-7t"');
+    } else if (spec.activeTab === '10t') {
+        html = html.replace(/class="tab-btn active"\s+data-target="unit-3t"/, 'class="tab-btn" data-target="unit-3t"');
+        html = html.replace(/class="tab-btn"\s+data-target="unit-10t"/, 'class="tab-btn active" data-target="unit-10t"');
+        html = html.replace(/class="unit-tab-content active"\s+id="unit-3t"/, 'class="unit-tab-content" id="unit-3t"');
+        html = html.replace(/class="unit-tab-content"\s+id="unit-10t"/, 'class="unit-tab-content active" id="unit-10t"');
     } else if (spec.activeTab === '15t') {
         html = html.replace(/class="tab-btn active"\s+data-target="unit-3t"/, 'class="tab-btn" data-target="unit-3t"');
         html = html.replace(/class="tab-btn"\s+data-target="unit-15t"/, 'class="tab-btn active" data-target="unit-15t"');
