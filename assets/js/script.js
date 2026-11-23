@@ -108,6 +108,17 @@ document.addEventListener('DOMContentLoaded', () => {
     initTabs('unit');
     initTabs('crane');
 
+    // Halaman turunan: lompat sekali ke section relevan setelah tab aktif dibuka.
+    const { scrollTarget, openTab } = document.body.dataset;
+    const openPanel = openTab ? document.getElementById(openTab) : null;
+    openPanel?.classList.add('active');
+    if (scrollTarget) {
+        const section = document.getElementById(scrollTarget.slice(1));
+        const jump = () => section?.scrollIntoView();
+        if (document.readyState === 'complete') jump();
+        else window.addEventListener('load', jump, { once: true });
+    }
+
     const langButton = document.querySelector('.lang-dropdown-btn');
     const langDropdown = document.querySelector('.lang-dropdown');
     if (langButton && langDropdown) {

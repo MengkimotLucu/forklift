@@ -5,3 +5,6 @@ BLOG_PLAN.md
 prd.md
 SEO_AUDIT.md
 SEO_KEYWORD_MAP.md 
+# dependencies (script build pakai TS, tapi runtime tak butuh packagenya)
+node_modules/
+

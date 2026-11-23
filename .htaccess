@@ -2,14 +2,10 @@
   RewriteEngine On
   RewriteBase /
 
-  # Rewrite EN SPA routes
-  RewriteRule ^en/(home|fleet|gallery|areas|testimonials|faq)/?$ en/$1.html [L,NC]
-
-  # Rewrite ID SPA routes
-  RewriteRule ^(beranda|armada|galeri|wilayah|layanan|faq)/?$ $1.html [L,NC]
-
-  # Serve HTML files without extension (Clean URLs)
+  # Halaman section lama kini 301 (lihat vercel.json).
+  # /slug → /slug.html hanya untuk file yang benar-benar ada.
   RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME}\.html -f
   RewriteRule ^(.*?)/?$ $1.html [L]
 </IfModule>
