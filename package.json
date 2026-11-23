@@ -2,12 +2,13 @@
   "name": "satria-forklift",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
   "scripts": {
-    "build": "node src/build.ts && node scripts/icons.ts",
+    "build": "node src/build.ts && node scripts/icons.ts && node scripts/minify-css.ts && node scripts/sitemap.ts",
     "test": "node src/check.ts",
-    "typecheck": "tsc --noEmit",
-    "css": "node scripts/minify-css.ts",
-    "sitemap": "node scripts/sitemap.ts"
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
