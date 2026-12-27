@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { pairs, type Page } from './pages.ts';
+import { priceRows } from './prices.ts';
 
 const ROOT = join(import.meta.dirname, '..');
 const ORIGIN = 'https://www.satriaforklift.com';
@@ -31,6 +32,39 @@ export const tabs = [
   'crane-45t',
 ] as const;
 
+/** Tabel harga untuk disuntik ke <!-- TABEL_HARGA --> (homepage + tiap halaman kapasitas). */
+export function priceTable(isEn: boolean): string {
+  const t = isEn
+    ? {
+        head: 'Forklift Rental Rates &mdash; Bandung Raya',
+        intro: 'Indicative price per shift (6 working hours on site), including diesel, SIO operator, and mobilisation inside Bandung Raya. Overtime, night shift, and long-term contracts are quoted separately.',
+        cols: ['Capacity', 'Rate / shift', 'Best for'],
+        note: 'Prices are indicative and confirmed after we check location, load weight, and site access. Mobile crane 20&ndash;45 ton is quoted per project.',
+        cta: 'Request a quote',
+      }
+    : {
+        head: 'Harga Sewa Forklift &mdash; Bandung Raya',
+        intro: 'Harga indikatif per shift (6 jam kerja di lokasi), sudah termasuk solar, operator ber-SIO, dan mobilisasi dalam Bandung Raya. Lembur, shift malam, dan kontrak bulanan dihitung terpisah.',
+        cols: ['Kapasitas', 'Harga / shift', 'Cocok untuk'],
+        note: 'Harga bersifat indikatif dan dikonfirmasi setelah kami cek lokasi, berat beban, serta akses masuk. Mobile crane 20&ndash;45 ton dihitung per proyek.',
+        cta: 'Minta penawaran',
+      };
+  return `<div class="price-block">
+    <h3>${t.head}</h3>
+    <p>${t.intro}</p>
+    <div class="price-table-wrapper">
+      <table class="price-table">
+        <thead><tr><th>${t.cols[0]}</th><th>${t.cols[1]}</th><th>${t.cols[2]}</th></tr></thead>
+        <tbody>
+${priceRows()}
+        </tbody>
+      </table>
+    </div>
+    <p class="price-note">${t.note}</p>
+    <a rel="nofollow" href="https://wa.me/6281282215544?text=Halo%20Satria%20Mandiri%20Forklift%2C%20saya%20minta%20penawaran%20harga%20sewa%20forklift.%20Lokasi%3A%20____.%20Kapasitas%3A%20____.%20Jadwal%3A%20____." class="btn-primary">${t.cta}</a>
+  </div>`;
+}
+
 export function render(spec: Page, alt: Page, head: string, isEn: boolean): string {
   const url = `${ORIGIN}/${spec.slug}`;
   const altUrl = `${ORIGIN}/${alt.slug}`;
@@ -40,6 +74,7 @@ export function render(spec: Page, alt: Page, head: string, isEn: boolean): stri
   const boxTitle = isEn ? 'Special Service Focus' : 'Fokus Layanan Khusus';
 
   let html = head;
+  html = swap(html, /<!-- TABEL_HARGA -->/, priceTable(isEn));
   html = swap(html, /<title>[\s\S]*?<\/title>/, `<title>${plain(spec.title)}</title>`);
   html = swap(html, /(<meta name="description"[^>]*content=")[^"]*"/, `$1${esc(spec.description)}"`);
   html = swap(html, /(<link rel="canonical"[^>]*href=")[^"]*"/, `$1${url}"`);
@@ -57,7 +92,7 @@ export function render(spec: Page, alt: Page, head: string, isEn: boolean): stri
     `<div class="seo-feature-box">
                             <div class="seo-feature-icon" aria-hidden="true"></div>
                             <div class="seo-feature-text">
-                                <h4>${boxTitle}</h4>${spec.body}
+                                <h4>${boxTitle}</h4>${spec.body}${priceTable(isEn)}
                             </div>
                         </div>`,
   );

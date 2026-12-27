@@ -35,6 +35,8 @@ for (const { id, en } of pairs) {
     check(same(html, `hreflang="id" href="https://www.satriaforklift.com/${idAlt}"`), `${spec.out}: hreflang id`);
     check(same(html, `hreflang="en" href="https://www.satriaforklift.com/${enAlt}"`), `${spec.out}: hreflang en`);
     check(same(html, spec.body.trim().slice(0, 30)), `${spec.out}: body unik tersuntik`);
+    check(same(html, 'Rp 1,3 jt–Rp 1,8 jt'), `${spec.out}: tabel harga`);
+    check(same(html, '"latitude": "-6.9479444"'), `${spec.out}: geo sesuai alamat Karasak Lama`);
     check(!html.includes('DESKRIPSI_KHUSUS_PROYEK'), `${spec.out}: placeholder terhapus`);
     check(!html.includes('cdnjs.cloudflare.com/ajax/libs/font-awesome'), `${spec.out}: tanpa CDN ikon`);
     check(!/<i class="fa[sbr] fa-/.test(html), `${spec.out}: tanpa <i class="fa...">`);

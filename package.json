@@ -6,7 +6,7 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "build": "node src/build.ts && node scripts/icons.ts && node scripts/minify-css.ts && node scripts/sitemap.ts",
+    "build": "node src/build.ts && node scripts/prices-html.ts && node scripts/icons.ts && node scripts/minify-css.ts && node scripts/sitemap.ts",
     "test": "node src/check.ts",
     "typecheck": "tsc --noEmit"
   },

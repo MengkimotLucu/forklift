@@ -506,4 +506,140 @@ export const pairs: Array<{ id: Page; en: Page }> = [
         `,
     },
   },
+  {
+    id: {
+      lang: 'id',
+      out: 'sewa-forklift-kopo-bandung.html',
+      slug: 'sewa-forklift-kopo-bandung',
+      title: 'Sewa Forklift Kopo Bandung | Gudang & Pabrik | Satria Mandiri',
+      description:
+        'Sewa forklift diesel 3-15 ton di Kopo, Bandung Selatan. Dekat Bizpark & akses Tol Soroja, operator SIO, mobilisasi cepat dari pool Karasak.',
+      h1: 'Sewa Forklift Diesel di Kopo Bandung',
+      subtitle: 'GUDANG & PABRIK KORIDOR KOPO – SOEKARNO-HATTA',
+      desc: 'Forklift diesel 3-15 ton untuk kawasan gudang Kopo, Kopo Bizpark, dan pabrik sepanjang Soekarno-Hatta dengan mobilisasi cepat.',
+      activeTab: 'all',
+      body: `
+            <p>Koridor Kopo adalah jalur pergudangan padat Bandung Selatan: Kopo Sayati, Cigondewah, hingga Kopo Bizpark. Beban kerja di sini didominasi bongkar palet, penataan rak tinggi, dan perpindahan barang antar gudang dalam waktu singkat.</p>
+            <p>Pool kami di Karasak Lama berjarak sekitar 6 km dari Kopo, sehingga unit bisa tiba tanpa biaya trailer panjang. Untuk gudang dengan lorong rapat, unit 3 ton pilihan utama; untuk gudang dengan beban kontainer, tersedia 7-15 ton.</p>
+        `,
+    },
+    en: {
+      lang: 'en',
+      out: 'en/rent-forklift-kopo-bandung.html',
+      slug: 'rent-forklift-kopo-bandung',
+      title: 'Forklift Rental Kopo Bandung | Warehouses | Satria Mandiri',
+      description:
+        'Rent 3-15 ton diesel forklifts in Kopo, South Bandung. Close to Bizpark and the Soroja toll, SIO operators, fast mobilisation from our Karasak pool.',
+      h1: 'Diesel Forklift Rental in Kopo, Bandung',
+      subtitle: 'WAREHOUSES & FACTORIES ALONG THE KOPO CORRIDOR',
+      desc: '3-15 ton diesel forklifts for the Kopo warehouse belt, Kopo Bizpark, and plants along Soekarno-Hatta with fast mobilisation.',
+      activeTab: 'all',
+      body: `
+            <p>The Kopo corridor is South Bandung's dense warehousing belt: Kopo Sayati, Cigondewah, up to Kopo Bizpark. Work here is dominated by pallet handling, high racking, and moving goods between warehouses quickly.</p>
+            <p>Our Karasak Lama pool sits about 6 km from Kopo, so units arrive without long trailer cost. For tight aisles we recommend 3-ton units; container loads are served by 7-15 ton units.</p>
+        `,
+    },
+  },
+  {
+    id: {
+      lang: 'id',
+      out: 'sewa-forklift-soreang-bandung.html',
+      slug: 'sewa-forklift-soreang-bandung',
+      title: 'Sewa Forklift Soreang Kab. Bandung | Satria Mandiri Forklift',
+      description:
+        'Rental forklift diesel 3-15 ton di Soreang, Kabupaten Bandung. Melayani pabrik garmen, depo, dan proyek lewat Tol Soroja. Operator SIO.',
+      h1: 'Sewa Forklift Diesel di Soreang Kabupaten Bandung',
+      subtitle: 'PABRIK GARMEN, DEPO, DAN PROYEK KABUPATEN BANDUNG',
+      desc: 'Forklift diesel 3-15 ton untuk pabrik garmen, gudang, dan proyek di Soreang dan sekitarnya. Mobilisasi via Tol Soroja, operator SIO.',
+      activeTab: 'all',
+      body: `
+            <p>Soreang dan sabuk pabrik garmen sekitarnya (Katapang, Kutawaringin, Banjaran) membutuhkan forklift yang tahan kerja shift panjang di lantai pabrik dan halaman paving. Karakter beban di sini umumnya palet bahan jadi dan gulungan/boks ekspor.</p>
+            <p>Akses Tol Soroja membuat pengiriman unit dari Bandung Kota lebih efisien, termasuk pada jam produksi. Tersedia skema kontrak bulanan untuk pabrik yang butuh unit standby setiap hari.</p>
+        `,
+    },
+    en: {
+      lang: 'en',
+      out: 'en/rent-forklift-soreang-bandung.html',
+      slug: 'rent-forklift-soreang-bandung',
+      title: 'Forklift Rental Soreang Bandung Regency | Satria Mandiri',
+      description:
+        'Rent 3-15 ton diesel forklifts in Soreang, Bandung Regency. Serving garment plants, depots, and projects via the Soroja toll. SIO operators.',
+      h1: 'Diesel Forklift Rental in Soreang, Bandung Regency',
+      subtitle: 'GARMENT PLANTS, DEPOTS, AND PROJECTS IN BANDUNG REGENCY',
+      desc: '3-15 ton diesel forklifts for garment factories, warehouses, and projects in Soreang and surroundings. Soroja toll access, SIO operators.',
+      activeTab: 'all',
+      body: `
+            <p>Soreang and the surrounding garment belt (Katapang, Kutawaringin, Banjaran) need forklifts that hold up to long shifts on factory floors and paved yards. Loads here are typically finished-goods pallets and export cartons.</p>
+            <p>The Soroja toll keeps dispatch from Bandung City efficient, including during production hours. Monthly standby contracts are available for plants that need a unit every day.</p>
+        `,
+    },
+  },
+  {
+    id: {
+      lang: 'id',
+      out: 'sewa-forklift-padalarang.html',
+      slug: 'sewa-forklift-padalarang',
+      title: 'Sewa Forklift & Crane Padalarang | Satria Mandiri Forklift',
+      description:
+        'Rental forklift diesel 3-15 ton dan mobile crane di Padalarang, KBB. Melayani kawasan industri dan proyek perumahan lewat Tol Padalarang.',
+      h1: 'Sewa Forklift & Crane di Padalarang Bandung Barat',
+      subtitle: 'KAWASAN INDUSTRI DAN PROYEK BANDUNG BARAT',
+      desc: 'Forklift diesel 3-15 ton serta mobile crane untuk kawasan industri dan proyek Padalarang, Batujajar, dan Bandung Barat.',
+      activeTab: 'all',
+      body: `
+            <p>Padalarang menjadi simpul industri dan logistik Bandung Barat: pabrik tekstil, pergudangan, serta proyek perumahan skala besar. Venue operasi sering berupa halaman berkerikil atau jalan beton yang menuntut ground clearance lebih tinggi — semua unit kami diesel.</p>
+            <p>Berada di jalur Tol Padalarang membuat mobilisasi unit berat masuk cepat. Untuk proyek struktur, mobile crane 20-45 ton dapat dikirim dalam paket yang sama dengan forklift.</p>
+        `,
+    },
+    en: {
+      lang: 'en',
+      out: 'en/rent-forklift-padalarang.html',
+      slug: 'rent-forklift-padalarang',
+      title: 'Forklift & Crane Rental Padalarang | Satria Mandiri Forklift',
+      description:
+        'Rent 3-15 ton diesel forklifts and mobile cranes in Padalarang, West Bandung. Serving industrial zones and projects via the Padalarang toll.',
+      h1: 'Forklift & Crane Rental in Padalarang, West Bandung',
+      subtitle: 'INDUSTRIAL ZONES AND PROJECTS IN WEST BANDUNG',
+      desc: '3-15 ton diesel forklifts and mobile cranes for industrial zones and projects in Padalarang, Batujajar, and West Bandung.',
+      activeTab: 'all',
+      body: `
+            <p>Padalarang is West Bandung's industrial and logistics junction: textile plants, warehousing, and large housing projects. Work sites range from gravel yards to concrete roads, so the extra ground clearance of our diesel fleet matters.</p>
+            <p>Direct Padalarang toll access keeps heavy unit dispatch quick. For structural work, 20-45 ton mobile cranes can be delivered in the same package as forklifts.</p>
+        `,
+    },
+  },
+  {
+    id: {
+      lang: 'id',
+      out: 'sewa-forklift-cimahi.html',
+      slug: 'sewa-forklift-cimahi',
+      title: 'Sewa Forklift Cimahi | Kawasan Industri Leuwigajah | Satria Mandiri',
+      description:
+        'Sewa forklift diesel 3-15 ton di Cimahi: Leuwigajah, Cibeureum, Cimahi Selatan. Blok tektonik dan pergudangan, operator SIO, respon cepat.',
+      h1: 'Sewa Forklift Diesel di Cimahi',
+      subtitle: 'LEUWIGAJAH, CIBEUREUM, DAN KAWASAN INDUSTRI CIMAHI',
+      desc: 'Forklift diesel 3-15 ton untuk kawasan industri Leuwigajah, Cibeureum, dan pergudangan Cimahi dengan respon cepat.',
+      activeTab: 'all',
+      body: `
+            <p>Cimahi punya karakter industri berbeda dari Bandung Kota: banyak pabrik tektonik dan garmen di Leuwigajah dan Cibeureum dengan halaman sempit, akses gang, serta larangan truk besar masuk jam tertentu. Unit 3-5 ton paling sering dipakai karena lebih mudah bermanuver.</p>
+            <p>Karena jarak dari pool Karasak Lama hanya sekitar 10 km, mobilisasi bisa dilakukan dini hari sehingga unit siap saat shift pagi dimulai. Operator SIO tersedia untuk kerja shift maupun lembur.</p>
+        `,
+    },
+    en: {
+      lang: 'en',
+      out: 'en/rent-forklift-cimahi.html',
+      slug: 'rent-forklift-cimahi',
+      title: 'Forklift Rental Cimahi | Leuwigajah Industrial Zone | Satria Mandiri',
+      description:
+        'Rent 3-15 ton diesel forklifts in Cimahi: Leuwigajah, Cibeureum, South Cimahi. Textile and garment plants, SIO operators, fast response.',
+      h1: 'Diesel Forklift Rental in Cimahi',
+      subtitle: 'LEUWIGAJAH, CIBEUREUM, AND CIMAHI INDUSTRIAL ZONES',
+      desc: '3-15 ton diesel forklifts for the Leuwigajah and Cibeureum industrial zones plus Cimahi warehousing, with fast response.',
+      activeTab: 'all',
+      body: `
+            <p>Cimahi's industrial profile differs from Bandung City: many textile and garment plants in Leuwigajah and Cibeureum work with tight yards, narrow access lanes, and heavy-truck restrictions at certain hours. 3-5 ton units are the most used because they manoeuvre more easily.</p>
+            <p>About 10 km from our Karasak Lama pool, dispatch can run before dawn so the unit is ready when the morning shift starts. SIO operators are available for shifts and overtime.</p>
+        `,
+    },
+  },
 ];
